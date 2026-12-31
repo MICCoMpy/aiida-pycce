@@ -1,0 +1,35 @@
+{
+ "CaWO4_Er_phi46p5": {
+  "note": "Er3+ on the Ca site of CaWO4, settings of Le Dantec et al., Sci. Adv. 7, eabj9786 (2021), supplementary section 2: measured g (g_perp 8.38, g_par 1.247, axis c), 67.2 mT in the ab plane at 46.5 deg from a, 183W nuclei only. Same input as HT_3D_Hosts.py.",
+  "cif": "CaWO4.cif",
+  "center_element": "Ca",
+  "center_frac": "0.0 0.0 0.5",
+  "gtensor": "8.38 0 0 0 8.38 0 0 0 1.247",
+  "field_dir": "0.68835458 0.72537437 0.00000000",
+  "mag_field": 672.0,
+  "isotopes": "183W 0.145",
+  "maxtime": 80.0
+ },
+ "CaWO4_Er_phi32": {
+  "note": "The same site with the field at 32 deg from a: a second row on one structure file.",
+  "cif": "CaWO4.cif",
+  "center_element": "Ca",
+  "center_frac": "0.0 0.0 0.5",
+  "gtensor": "8.38 0 0 0 8.38 0 0 0 1.247",
+  "field_dir": "0.84804810 0.52991926 0.00000000",
+  "mag_field": 672.0,
+  "isotopes": "183W 0.145",
+  "maxtime": 80.0
+ },
+ "CeO2_Er": {
+  "note": "Er3+ on the Ce site of CeO2 (cubic site): measured g = 6.759 of the cubic centre (Komet, Low and Linares, Phys. Lett. 19, 473 (1965)), 0.1 T along a cube axis, natural abundances. 17O (0.038 %) is the only nuclear spin, so the bath is sparse: the pair cutoff and the time window are larger than for CaWO4.",
+  "cif": "CeO2.cif",
+  "center_element": "Ce",
+  "center_frac": "0.0 0.0 0.0",
+  "gtensor": "6.759 0 0 0 6.759 0 0 0 6.759",
+  "field_dir": "0 0 1",
+  "mag_field": 1000.0,
+  "r_dipole": 38.0,
+  "maxtime": 170.0
+ }
+}
